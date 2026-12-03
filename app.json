@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Exp Dot",
+    "slug": "hisab",
+    "version": "1.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.emonsoft.expdot"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.emonsoft.expdot",
+      "versionCode": 3
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-sharing"
+    ],
+    "extra": {
+      "googleWebClientId": "989730042874-nv0ar7rg83j8q4b54ah2ncp8fcj7aanm.apps.googleusercontent.com"
+    }
+  }
+}
